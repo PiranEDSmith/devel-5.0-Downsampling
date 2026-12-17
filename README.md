@@ -1,3 +1,7 @@
+# Intro
+This is a version of EPOCH branch devel-5.0 which has changes integrating Chris Arran's particle downsampling code. Only epoch2d is included. This version was used in my master's project. The antenna functionality from devel-5.0 was used to generate a fixed magnetic field. The downsampling code was used to improve performance.
+
+
 # EPOCH instructions
 
 To clone this repository from GitHub, use the command:
